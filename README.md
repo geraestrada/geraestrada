@@ -3,7 +3,7 @@
 🎯 Data Analyst en formación | Tegucigalpa, Honduras 🇭🇳
 
 Soy Coordinador de Activos Fijos en transición hacia el análisis de datos,
-actualmente finalizando el **Google Data Analytics Professional Certificate**.
+he finalizado el **Google Data Analytics Professional Certificate** y estoy estudiando el **Certificado Profesional de Ciencia de datos de IBM**.
 
 ## 🛠️ Herramientas & Tecnologías
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
